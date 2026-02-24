@@ -223,7 +223,7 @@ section.setores .setor-card-link:hover .setor-card-cta {
 @media screen and (max-width: 1000px) {
   section.setores {
     gap: 28px;
-    padding: 72px 0px 72px 0px;
+    padding: 72px 0px 72px 24px;
   }
 
   section.setores .setores-cabecalho {

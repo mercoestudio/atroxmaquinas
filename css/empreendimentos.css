@@ -30,7 +30,7 @@ section.empreendimentos .texto p {
   font-family: var(--regular);
   font-size: var(--f2);
   line-height: 1.5;
-  margin: 10px 0 15px;
+  margin: 10px 0px 16px 0px;
   max-width: 300px;
   width: 100%;
 }
@@ -175,13 +175,15 @@ section.empreendimentos .slide-leave-active {
 @media screen and (max-width: 1000px) {
   section.empreendimentos {
     flex-direction: column;
-    padding: 60px 0;
+    padding: 60px 0px 60px 0px;
   }
   section.empreendimentos .texto {
     align-items: center;
     padding: 0 30px;
     text-align: center;
     width: 100%;
+    justify-content: center;
+    margin: 0 auto;
   }
   section.empreendimentos .texto h2 {
     font-size: var(--f5);
@@ -189,7 +191,7 @@ section.empreendimentos .slide-leave-active {
     text-align: center;
   }
   section.empreendimentos .texto p {
-    font-size: var(--f1);
+    font-size: var(--f2);
     max-width: 300px;
     text-align: center;
   }
@@ -213,6 +215,7 @@ section.empreendimentos .slide-leave-active {
     gap: 15px;
     justify-content: flex-start;
     padding: 0 30px;
+    margin-left: 24px;
   }
   section.empreendimentos .carrossel .quadros::-webkit-scrollbar {
     display: none;

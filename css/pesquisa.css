@@ -1,0 +1,240 @@
+﻿/* PESQUISA */
+section.busca {
+  align-items: center;
+  background-color: var(--cor-gelo);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: visible;
+  padding: 100px 0 150px;
+  position: relative;
+  z-index: 5;
+  width: 100%;
+}
+section.busca svg.divisor {
+  bottom: -2px;
+  position: absolute;
+  right: 0;
+  width: 400px;
+  fill: var(--cor-branco);
+}
+section.busca .titulo {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+section.busca .titulo img {
+  width: 42px;
+}
+section.busca .titulo h2 {
+  color: var(--cor-preto);
+  font-family: var(--estilo);
+  font-size: var(--f6);
+  margin: 20px 0 10px;
+}
+section.busca .titulo h2 span {
+  font-family: var(--estilo-bold);
+}
+section.busca .titulo p {
+  color: var(--cor-preto);
+  font-family: var(--regular);
+  font-size: var(--f2);
+  margin: 0 0 20px;
+}
+section.busca .campo {
+  max-width: 800px;
+  position: relative;
+  z-index: 8;
+  width: 100%;
+}
+section.busca .campo,
+section.busca .campo .icone {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+section.busca .campo .icone {
+  background-color: var(--cor-azul);
+  border-radius: 50px;
+  height: 50px;
+  left: 10px;
+  pointer-events: none;
+  position: absolute;
+  width: 50px;
+}
+section.busca .campo .icone svg {
+  width: 15px;
+  fill: var(--cor-branco);
+}
+section.busca .campo input {
+  background-color: var(--cor-branco);
+  border: 1px solid var(--cor-branco);
+  border-radius: 50px;
+  color: var(--cor-preto);
+  font-family: var(--regular);
+  font-size: var(--f3);
+  height: 70px;
+  padding: 0 120px 0 75px;
+  transition: all 0.3s;
+  width: 100%;
+}
+section.busca .campo input::-moz-placeholder {
+  color: var(--cor-cinza);
+}
+section.busca .campo input::placeholder {
+  color: var(--cor-cinza);
+}
+section.busca .campo input:focus {
+  border: 1px solid var(--cor-azul);
+  color: var(--cor-azul);
+}
+section.busca .campo > button {
+  background-color: var(--cor-gelo);
+  border-radius: 50px;
+  font-family: var(--regular);
+  font-size: var(--f2);
+  height: 50px;
+  position: absolute;
+  right: 10px;
+  transition: all 0.3s;
+  width: 100px;
+}
+section.busca .campo > button:hover {
+  background-color: var(--cor-azul);
+  color: var(--cor-branco);
+}
+section.busca .campo .autocomplete-lista {
+  -webkit-overflow-scrolling: touch;
+  background-color: var(--cor-branco);
+  border: 1px solid #d9d9d9;
+  border-radius: 18px;
+  box-shadow: 0 16px 30px #0908081a;
+  left: 0;
+  margin-top: 10px;
+  max-height: 280px;
+  overscroll-behavior: contain;
+  overflow-y: auto;
+  padding: 8px;
+  position: absolute;
+  right: 0;
+  top: calc(100% + 2px);
+  z-index: 30;
+}
+section.busca .campo .autocomplete-lista::-webkit-scrollbar {
+  width: 6px;
+}
+section.busca .campo .autocomplete-lista::-webkit-scrollbar-thumb {
+  background-color: #8484848c;
+  border-radius: 50px;
+}
+section.busca .campo .autocomplete-item {
+  align-items: flex-start;
+  background: transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  text-align: left;
+  transition: all 0.2s;
+  width: 100%;
+}
+section.busca .campo .autocomplete-item:hover,
+section.busca .campo .autocomplete-item.ativo {
+  background-color: var(--cor-vermelho);
+}
+section.busca .campo .autocomplete-item .autocomplete-nome {
+  color: var(--cor-preto);
+  font-family: var(--semibold);
+  font-size: var(--f2);
+  line-height: 1.25;
+}
+section.busca .campo .autocomplete-item:hover .autocomplete-nome,
+section.busca .campo .autocomplete-item.ativo .autocomplete-nome {
+  color: var(--cor-branco);
+}
+section.busca .campo .autocomplete-item .autocomplete-categoria {
+  color: var(--cor-cinza);
+  font-family: var(--regular);
+  font-size: var(--f1);
+  line-height: 1.2;
+}
+section.busca .campo .autocomplete-item:hover .autocomplete-categoria,
+section.busca .campo .autocomplete-item.ativo .autocomplete-categoria {
+  color: rgb(255, 255, 255, 0.82);
+}
+section.busca .campo .autocomplete-vazio {
+  color: var(--cor-cinza);
+  font-family: var(--regular);
+  font-size: var(--f1);
+  line-height: 1.3;
+  padding: 10px 12px;
+  text-align: left;
+}
+@media screen and (max-width: 1000px) {
+  section.busca {
+    padding: 80px 24px 140px;
+  }
+  section.busca svg.divisor {
+    width: 300px;
+  }
+  section.busca .titulo img {
+    width: 32px;
+    margin-bottom: 2px;
+  }
+  section.busca .titulo h2 {
+    font-size: var(--f5);
+    line-height: 1.3;
+    margin: 15px 0 8px;
+    max-width: 380px;
+    text-align: center;
+    width: 100%;
+  }
+  section.busca .titulo p {
+    font-size: var(--f2);
+    margin: 0 0 15px;
+    text-align: center;
+    margin: 7px 0px 20px 0px;
+  }
+  section.busca .campo {
+    max-width: 100%;
+  }
+  section.busca .campo .icone {
+    height: 40px;
+    left: 8px;
+    width: 40px;
+  }
+  section.busca .campo .icone svg {
+    width: 12px;
+  }
+  section.busca .campo input {
+    font-size: var(--f2);
+    height: 60px;
+    padding: 0 100px 0 60px;
+  }
+  section.busca .campo > button {
+    font-size: var(--f1);
+    height: 40px;
+    right: 8px;
+    width: 80px;
+  }
+  section.busca .campo .autocomplete-lista {
+    border-radius: 14px;
+    max-height: 230px;
+    padding: 6px;
+    top: calc(100% + 6px);
+  }
+  section.busca .campo .autocomplete-item {
+    border-radius: 10px;
+    padding: 8px 10px;
+  }
+  section.busca .campo .autocomplete-item .autocomplete-nome {
+    font-size: var(--f1);
+  }
+  section.busca .campo .autocomplete-item .autocomplete-categoria {
+    font-size: 11px;
+  }
+}

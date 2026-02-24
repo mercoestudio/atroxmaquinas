@@ -1,0 +1,29 @@
+﻿/* DIFERENCIAIS */
+section.quadros{align-items:center;background-color:var(--cor-preto);display:flex;flex-direction:column;justify-content:center;padding:100px 80px;width:100%}section.quadros h2{color:var(--cor-branco);font-family:var(--estilo);font-size:var(--f6);line-height:1.3;margin:0 0 60px;max-width:700px;text-align:center;width:100%}section.quadros h2 span{font-family:var(--estilo-bold)}section.quadros .cards{align-items:flex-start;display:flex;gap:30px;justify-content:center;max-width:1200px;width:100%}section.quadros .cards .card{align-items:center;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background-color:#ffffff10;border-radius:20px;display:flex;flex-direction:column;justify-content:flex-start;padding:50px 30px;text-align:center;width:calc(33.33% - 20px)}section.quadros .cards .card .icone{align-items:center;background:linear-gradient(135deg,#ffffff35,#ffffff10);border-radius:50%;display:flex;height:90px;justify-content:center;margin:0 0 30px;width:90px}section.quadros .cards .card .icone svg{max-height:35px;width:35px;fill:var(--cor-branco)}section.quadros .cards .card h3{font-family:var(--semibold);font-size:var(--f3);margin:0 0 15px}section.quadros .cards .card h3,section.quadros .cards .card p{color:var(--cor-branco);line-height:1.5;max-width:250px;width:100%}section.quadros .cards .card p{font-family:var(--regular);font-size:var(--f2);opacity:.8}@media screen and (max-width:1000px){section.quadros{padding:60px 30px}section.quadros h2{font-size:var(--f5);margin:0 0 30px}section.quadros .cards{flex-direction:column;gap:20px}section.quadros .cards .card{padding:40px 30px;width:100%}section.quadros .cards .card .icone{height:70px;margin:0 0 20px;width:70px}section.quadros .cards .card .icone svg{max-height:28px;width:28px}section.quadros .cards .card h3{font-size:var(--f3);margin:0 0 10px;max-width:250px}section.quadros .cards .card p{font-size:var(--f2);max-width:250px}}
+
+
+/* DIVISOR ENTRE DIFERENCIAIS E SETORES */
+section.quadros {
+  overflow: hidden;
+  padding-bottom: 170px;
+  position: relative;
+}
+
+section.quadros svg.divisor {
+  bottom: -2px;
+  fill: var(--cor-gelo);
+  left: auto;
+  position: absolute;
+  right: 0;
+  width: clamp(260px, 30vw, 420px);
+}
+
+@media screen and (max-width: 1000px) {
+  section.quadros {
+    padding-bottom: 120px;
+  }
+
+  section.quadros svg.divisor {
+    width: min(260px, 65vw);
+  }
+}

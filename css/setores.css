@@ -1,0 +1,316 @@
+﻿/* SETORES */
+section.setores {
+  align-items: stretch;
+  background-color: var(--cor-gelo);
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  overflow: hidden;
+  padding: 96px 0px 120px 80px;
+  position: relative;
+  width: 100%;
+}
+
+section.setores .setores-cabecalho {
+  align-items: flex-end;
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  width: 100%;
+}
+
+section.setores .setores-cabecalho .titulo {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 720px;
+}
+
+section.setores .setores-cabecalho .titulo h2 {
+  color: var(--cor-preto);
+  font-family: var(--estilo);
+  font-size: clamp(34px, 3.4vw, 56px);
+  line-height: 1;
+}
+
+section.setores .setores-cabecalho .titulo h2 span {
+  font-family: var(--estilo-bold);
+}
+
+section.setores .setores-cabecalho .titulo p {
+  color: var(--cor-cinza);
+  font-family: var(--regular);
+  font-size: var(--f3);
+  line-height: 1.45;
+  max-width: 680px;
+}
+
+section.setores .controles {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: 14px;
+  margin-right: 80px;
+}
+
+section.setores .controles .controle {
+  align-items: center;
+  background-color: transparent;
+  border: 1px solid #b8b8b8;
+  border-radius: 50%;
+  color: #8d8d8d;
+  display: flex;
+  height: 50px;
+  justify-content: center;
+  transition: all 0.3s;
+  width: 50px;
+}
+
+section.setores .controles .controle svg {
+  height: 24px;
+  width: 24px;
+}
+
+section.setores .controles .controle:not(:disabled):hover {
+  border-color: #111111;
+  color: #111111;
+  transform: translateY(-2px);
+}
+
+section.setores .controles .controle:disabled {
+  border-color: #d5d5d5;
+  color: #c0c0c0;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+section.setores .setores-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+section.setores .setores-track {
+  align-items: stretch;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 80px 8px 2px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  width: calc(100% + 80px);
+}
+
+section.setores .setor-card {
+  flex: 0 0 clamp(305px, 25.5vw, 350px);
+  min-height: 424px;
+  scroll-snap-align: start;
+}
+
+section.setores .setor-card-link {
+  background-color: var(--cor-branco);
+  border: 1px solid #dbdbdb;
+  border-radius: 16px;
+  color: var(--cor-preto);
+  display: flex;
+  flex-direction: column;
+  font-family: var(--regular);
+  height: 100%;
+  overflow: hidden;
+  transition:
+    transform 0.35s,
+    box-shadow 0.35s,
+    border-color 0.35s;
+}
+
+section.setores .setor-card-link:focus-visible {
+  box-shadow: 0 0 0 3px #c3010538;
+  outline: none;
+}
+
+section.setores .setor-card-link:hover {
+  border-color: #cfcfcf;
+  transform: translateY(-6px);
+}
+
+section.setores .setor-card-media {
+  aspect-ratio: 16 / 9;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 196px;
+  overflow: hidden;
+  padding: 18px;
+  position: relative;
+}
+
+section.setores .setor-card-media::before {
+  background: linear-gradient(180deg, #09080826 0%, #090808ad 100%);
+  content: '';
+  inset: 0;
+  position: absolute;
+  z-index: 1;
+}
+
+section.setores .setor-card-media::after {
+  border-left: 90px solid transparent;
+  border-top: 90px solid var(--cor-azul-escuro);
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 2;
+}
+
+section.setores .setor-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px 22px 18px;
+}
+
+section.setores .setor-card-body h3 {
+  color: var(--cor-preto);
+  font-family: var(--semibold);
+  font-size: clamp(18px, 1.95vw, 24px);
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+
+section.setores .setor-card-body p {
+  color: #313131;
+  font-family: var(--regular);
+  font-size: var(--f2);
+  line-height: 1.5;
+}
+
+section.setores .setor-card-cta {
+  align-items: center;
+  border-top: 1px solid #e6e6e6;
+  color: #202020;
+  display: flex;
+  font-family: var(--medium);
+  font-size: var(--f2);
+  justify-content: space-between;
+  margin-top: auto;
+  padding: 18px 22px 20px;
+  transition: color 0.3s;
+}
+
+section.setores .setor-card-cta svg {
+  height: 14px;
+  width: 18px;
+}
+
+section.setores .setor-card-link:hover .setor-card-cta {
+  color: var(--cor-vermelho);
+}
+
+@media screen and (max-width: 1300px) {
+  section.setores .setores-track {
+    padding-right: 42px;
+    width: calc(100% + 42px);
+  }
+
+  section.setores .setor-card {
+    flex-basis: clamp(292px, 35vw, 336px);
+    min-height: 488px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  section.setores {
+    gap: 28px;
+    padding: 72px 0px 72px 0px;
+  }
+
+  section.setores .setores-cabecalho {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  section.setores .setores-cabecalho .titulo h2 {
+    font-size: clamp(29px, 8vw, 46px);
+  }
+
+  section.setores .setores-cabecalho .titulo p {
+    font-size: var(--f2);
+    max-width: 100%;
+  }
+
+  section.setores .controles {
+    align-self: flex-end;
+    margin-right: 24px;
+  }
+
+  section.setores .setores-track {
+    gap: 16px;
+    padding-right: 30px;
+    width: calc(100% + 30px);
+  }
+
+  section.setores .setor-card {
+    flex-basis: min(82vw, 340px);
+    min-height: 468px;
+  }
+
+  section.setores .setor-card-body h3 {
+    font-size: clamp(23px, 5.4vw, 30px);
+  }
+
+  section.setores .setor-card-body p,
+  section.setores .setor-card-cta {
+    font-size: var(--f2);
+  }
+}
+
+@media screen and (max-width: 700px) {
+  section.setores {
+    padding: 72px 0px 72px 24px;
+  }
+
+  section.setores .setores-cabecalho .titulo h2 {
+    line-height: 1.05;
+  }
+
+  section.setores .controles .controle {
+    height: 44px;
+    width: 44px;
+  }
+
+  section.setores .controles .controle svg {
+    height: 21px;
+    width: 21px;
+  }
+
+  section.setores .setores-track {
+    width: calc(100% + 18px);
+    padding-right: 18px;
+  }
+
+  section.setores .setor-card {
+    flex-basis: min(86vw, 320px);
+    min-height: 446px;
+  }
+
+  section.setores .setor-card-media {
+    min-height: 176px;
+    padding: 14px;
+  }
+
+  section.setores .setor-card-media::after {
+    border-left-width: 72px;
+    border-top-width: 72px;
+  }
+
+  section.setores .setor-card-body {
+    padding: 20px 18px 14px;
+  }
+
+  section.setores .setor-card-cta {
+    padding: 16px 18px;
+  }
+}

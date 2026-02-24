@@ -1,0 +1,163 @@
+﻿/* HISTORIA */
+section.historia {
+  align-items: center;
+  background-color: var(--cor-preto);
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  padding: 100px 80px 110px 80px;
+  position: relative;
+  width: 100%;
+}
+section.historia svg.divisor {
+  bottom: -2px;
+  left: 0;
+  position: absolute;
+  width: 400px;
+  fill: var(--cor-branco);
+  transform: scaleX(-1);
+}
+section.historia .texto {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  padding: 0 50px 50px 0;
+  width: 45%;
+}
+section.historia .texto h2 {
+  color: var(--cor-branco);
+  font-family: var(--estilo);
+  font-size: var(--f8);
+  line-height: 1.3;
+}
+section.historia .texto h2 span {
+  font-family: var(--estilo-bold);
+}
+section.historia .texto p {
+  color: rgba(255, 255, 255, 0.8);
+  font-family: var(--regular);
+  font-size: 17px;
+  margin: 10px 0 0;
+  max-width: 550px;
+  line-height: 1.5;
+}
+section.historia .quadros {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  width: 55%;
+}
+section.historia .quadros .quadro {
+  align-items: center;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  background-color: #ffffff10;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  width: calc(25% - 10px);
+}
+section.historia .quadros .quadro h3 {
+  color: rgba(255, 255, 255, 0.9);
+  font-family: var(--estilo-bold);
+  font-size: var(--f8);
+  line-height: 1;
+  margin: 0 0 10px;
+}
+section.historia .quadros .quadro p {
+  color: rgba(255, 255, 255, 0.75);
+  font-family: var(--regular);
+  font-size: var(--f2);
+  line-height: 1.5;
+  max-width: 150px;
+
+  width: 100%;
+}
+section.historia .quadros .quadro.destaque {
+  align-items: flex-start;
+  background: linear-gradient(135deg, #ffffff35, #ffffff10);
+  justify-content: space-between;
+  padding: 20px;
+}
+section.historia .quadros .quadro.destaque svg {
+  width: 40px;
+  fill: rgba(255, 255, 255, 0.75);
+}
+section.historia .quadros .quadro.destaque p {
+  font-family: var(--semibold);
+  font-size: var(--f2);
+  max-width: 100%;
+  text-align: left;
+}
+@media screen and (max-width: 1100px) {
+  section.historia {
+    flex-direction: column;
+    padding: 90px 30px 140px;
+  }
+  section.historia svg.divisor {
+    width: 300px;
+  }
+  section.historia .texto {
+    align-items: center;
+    padding: 0 0 30px;
+    text-align: center;
+    width: 100%;
+  }
+  section.historia .texto h2 {
+    font-size: var(--f6);
+    text-align: center;
+  }
+  section.historia .texto p {
+    text-align: center;
+  }
+  section.historia .quadros {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+  section.historia .quadros .quadro {
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: flex-start;
+    padding: 20px 25px;
+    text-align: left;
+    width: 100%;
+  }
+  section.historia .quadros .quadro h3 {
+    font-size: var(--f6);
+    margin: 0;
+    min-width: 40px;
+    text-align: center;
+  }
+  section.historia .quadros .quadro p {
+    font-size: var(--f2);
+    margin: 0;
+    max-width: 100%;
+    text-align: left;
+  }
+  section.historia .quadros .quadro.destaque {
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: flex-start;
+    padding: 20px 25px;
+  }
+  section.historia .quadros .quadro.destaque svg {
+    min-width: 40px;
+    width: 40px;
+  }
+  section.historia .quadros .quadro.destaque p {
+    font-size: var(--f2);
+    text-align: left;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  section.historia .texto p {
+    margin: 12px 0px;
+  }
+}

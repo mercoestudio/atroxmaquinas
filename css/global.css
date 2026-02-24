@@ -1,0 +1,297 @@
+﻿/* GLOBAL */
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap');
+
+:root {
+  --cor-branco: #fff;
+  --cor-preto: #2d2d2d;
+  --cor-vermelho: #c30105;
+  --cor-vermelho-escuro: #8f0508;
+  --cor-gelo: #f5f5f5;
+  --cor-cinza: #6d6d6d;
+  --cor-azul: #111111;
+  --cor-azul-escuro: #090808;
+  --f0: 10px;
+  --f1: 12px;
+  --f2: 16px;
+  --f3: 18px;
+  --f4: 20px;
+  --f5: 25px;
+  --f6: 30px;
+  --f7: 40px;
+  --f8: 66px;
+  --f9: 88px;
+  --f10: 100px;
+  --regular: 'figtree-regular';
+  --medium: 'figtree-medium';
+  --semibold: 'figtree-semibold';
+  --bold: 'figtree-bold';
+  --estilo-bold: 'hurme-geometric-bold';
+  --estilo: 'hurme-geometric-regular';
+}
+@font-face {
+  font-display: swap;
+  font-family: figtree-regular;
+  font-style: normal;
+  font-weight: 400;
+  src: url('https://fonts.gstatic.com/s/figtree/v9/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_d_QF5e.ttf')
+    format('truetype');
+}
+@font-face {
+  font-display: swap;
+  font-family: figtree-medium;
+  font-style: normal;
+  font-weight: 500;
+  src: url('https://fonts.gstatic.com/s/figtree/v9/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_dNQF5e.ttf')
+    format('truetype');
+}
+@font-face {
+  font-display: swap;
+  font-family: figtree-semibold;
+  font-style: normal;
+  font-weight: 600;
+  src: url('https://fonts.gstatic.com/s/figtree/v9/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_ehR15e.ttf')
+    format('truetype');
+}
+@font-face {
+  font-display: swap;
+  font-family: figtree-bold;
+  font-style: normal;
+  font-weight: 700;
+  src: url('https://fonts.gstatic.com/s/figtree/v9/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_eYR15e.ttf')
+    format('truetype');
+}
+@font-face {
+  font-display: swap;
+  font-family: hurme-geometric-bold;
+  font-style: normal;
+  font-weight: 400;
+  src: url(../fonts/hurme-geometric-bold.woff) format('woff');
+}
+@font-face {
+  font-display: swap;
+  font-family: hurme-geometric-regular;
+  font-style: normal;
+  font-weight: 400;
+  src: url(../fonts/hurme-geometric-regular.woff) format('woff');
+}
+* {
+  border: 0;
+  box-sizing: border-box;
+  font-size: 100%;
+  font: inherit;
+  margin: 0;
+  outline: 0;
+  padding: 0;
+  text-decoration: none;
+  vertical-align: baseline;
+}
+html {
+  line-height: 1.15;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+body,
+html {
+  background-color: var(--cor-branco);
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+div,
+section {
+  scrollbar-width: none;
+}
+div::-webkit-scrollbar,
+section::-webkit-scrollbar {
+  display: none !important;
+}
+::-moz-selection {
+  background-color: var(--cor-vermelho);
+  color: var(--cor-branco);
+}
+::selection {
+  background-color: var(--cor-vermelho);
+  color: var(--cor-branco);
+}
+a,
+button,
+img,
+svg {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  -khtml-user-select: none;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  -webkit-text-size-adjust: none;
+  -webkit-touch-callout: none;
+  -o-user-select: none;
+}
+a {
+  background-color: transparent;
+  cursor: pointer;
+}
+img {
+  border-style: none;
+}
+button {
+  -moz-appearance: none !important;
+  -webkit-appearance: button;
+  appearance: button;
+  cursor: pointer;
+  font-family: inherit;
+  line-height: 1;
+  margin: 0;
+  overflow: visible;
+  text-transform: none;
+}
+button * {
+  pointer-events: none;
+}
+input {
+  line-height: 1;
+  overflow: visible;
+}
+input,
+textarea {
+  -moz-appearance: none !important;
+  -webkit-appearance: none;
+  appearance: none;
+}
+textarea {
+  overflow: auto;
+  scrollbar-width: none;
+}
+textarea::-webkit-scrollbar {
+  display: none;
+}
+[type='button'] {
+  -webkit-appearance: button;
+  -moz-appearance: button;
+  appearance: button;
+}
+[type='button']::-moz-focus-inner,
+button::-moz-focus-inner {
+  border-style: none;
+}
+@keyframes girando {
+  0% {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(1turn);
+  }
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    visibility: hidden;
+  }
+  to {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+    visibility: visible;
+  }
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+body,
+html {
+  scrollbar-color: #b5b5b5 #f2f2f2;
+  scrollbar-width: thin;
+}
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f2f2f2;
+}
+::-webkit-scrollbar-thumb {
+  background: #b5b5b5;
+  border: 2px solid #f2f2f2;
+  border-radius: 999px;
+  -webkit-transition: background 0.3s;
+  transition: background 0.3s;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #989898;
+}
+section.erro {
+  display: flex;
+}
+
+/* BOTOES */
+a.vermelho,
+a.azul,
+button.vermelho,
+button.azul {
+  align-items: center;
+  border-radius: 50px;
+  color: var(--cor-branco);
+  display: flex;
+  font-family: var(--semibold);
+  font-size: var(--f2);
+  justify-content: center;
+  padding: 10px 10px 10px 30px;
+  transition: all 0.3s;
+}
+a.vermelho:hover .icone,
+a.azul:hover .icone,
+button.vermelho:hover .icone,
+button.azul:hover .icone {
+  background-color: #ffffff40;
+}
+a.vermelho:hover .icone svg,
+a.azul:hover .icone svg,
+button.vermelho:hover .icone svg,
+button.azul:hover .icone svg {
+  transform: scale(1.2);
+}
+a.vermelho,
+button.vermelho {
+  background-color: var(--cor-vermelho);
+}
+a.vermelho:hover,
+button.vermelho:hover {
+  background-color: var(--cor-vermelho-escuro);
+}
+a.azul,
+button.azul {
+  background-color: var(--cor-azul);
+}
+a.azul:hover,
+button.azul:hover {
+  background-color: var(--cor-azul-escuro);
+}
+a.vermelho .icone,
+a.azul .icone,
+button.vermelho .icone,
+button.azul .icone {
+  align-items: center;
+  background-color: #ffffff20;
+  border-radius: 50px;
+  display: flex;
+  height: 40px;
+  justify-content: center;
+  margin: 0 0 0 30px;
+  transition: all 0.3s;
+  width: 40px;
+}
+a.vermelho .icone svg,
+a.azul .icone svg,
+button.vermelho .icone svg,
+button.azul .icone svg {
+  max-height: 16px;
+  width: 16px;
+  fill: var(--cor-branco);
+  transition: all 0.3s;
+}

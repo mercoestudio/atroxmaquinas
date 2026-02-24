@@ -560,6 +560,11 @@ footer.rodape {
   padding: 80px 80px 40px;
   width: 100%;
 }
+footer.rodape p,
+footer.rodape .topo .coluna .links a,
+footer.rodape .meio .contato .item .valor {
+  line-height: 1.5;
+}
 footer.rodape .topo {
   align-items: flex-start;
   border-bottom: 1px solid rgba(0, 0, 0, 0.125);
@@ -756,9 +761,6 @@ footer.rodape .base .assinatura p {
   footer.rodape .topo .coluna h3 {
     font-size: var(--f3);
     margin: 0 0 8px;
-  }
-  footer.rodape .topo .coluna .links {
-    gap: 12px;
   }
   footer.rodape .topo .coluna .links a {
     font-size: var(--f2);

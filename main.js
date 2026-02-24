@@ -916,13 +916,14 @@ const initEmpreendimentos = () => {
     });
   };
 
-  const scrollToMobileCard = () => {
+  const scrollToMobileCard = (behavior = 'smooth') => {
     const target = cards[mobileIndex];
-    if (!target) return;
-    target.scrollIntoView({
-      behavior: 'smooth',
-      block: 'nearest',
-      inline: 'start',
+    if (!target || !track) return;
+
+    // Mantem o scroll apenas horizontal no carrossel e evita deslocar a pagina.
+    track.scrollTo({
+      left: target.offsetLeft,
+      behavior,
     });
   };
 
@@ -1039,7 +1040,7 @@ const initEmpreendimentos = () => {
 
     if (mobile) {
       mobileIndex = (mobileIndex + 1) % cards.length;
-      scrollToMobileCard();
+      scrollToMobileCard('smooth');
 
       window.setTimeout(() => {
         animating = false;
@@ -1058,7 +1059,7 @@ const initEmpreendimentos = () => {
 
     if (mobile) {
       mobileIndex = mobileIndex === 0 ? cards.length - 1 : mobileIndex - 1;
-      scrollToMobileCard();
+      scrollToMobileCard('smooth');
 
       window.setTimeout(() => {
         animating = false;
@@ -1080,7 +1081,7 @@ const initEmpreendimentos = () => {
       startIndex = 0;
       rebuildCardsForViewport();
       render();
-      if (mobile) scrollToMobileCard();
+      if (mobile) scrollToMobileCard('auto');
     }
   };
 
@@ -1098,7 +1099,7 @@ const initEmpreendimentos = () => {
     clearDesktopTrackState();
     rebuildCardsForViewport();
     render();
-    if (mobile) scrollToMobileCard();
+    if (mobile) scrollToMobileCard('auto');
   };
 };
 
